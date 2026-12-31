@@ -1,6 +1,6 @@
 
     interface IGetArticle {
-        id?:number
+        id?:string
         title?:string
         descripton?:string
     }

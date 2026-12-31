@@ -1,14 +1,35 @@
 {
-    "article": [
-        {
-            "id": 1,
-            "title": "a title",
-            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus earum vitae architecto, sint accusamus voluptatum sed voluptatibus illo doloremque atque perferendis quis culpa fugit enim harum eligendi quaerat consectetur itaque?"
-        },
-        {
-            "id": 2,
-            "title": "another title",
-            "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus earum vitae architecto, sint accusamus voluptatum sed voluptatibus illo doloremque atque perferendis quis culpa fugit enim harum eligendi quaerat consectetur itaque?"
-        }
-    ]
+  "article": [
+    {
+      "id": "1",
+      "title": "a title",
+      "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus earum vitae architecto, sint accusamus voluptatum sed voluptatibus illo doloremque atque perferendis quis culpa fugit enim harum eligendi quaerat consectetur itaque?"
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus earum vitae architecto, sint accusamus voluptatum sed voluptatibus illo doloremque atque perferendis quis culpa fugit enim harum eligendi quaerat consectetur itaque?"
+    },
+    {
+      "id": "NGjyZ9wUiyo",
+      "title": "a title",
+      "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus earum vitae architecto, sint accusamus voluptatum sed voluptatibus illo doloremque atque perferendis quis culpa fugit enim harum eligendi quaerat consectetur itaque?"
+    },
+    {
+      "id": "zE6dB5QSZF8",
+      "title": "a title",
+      "description": "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus earum vitae architecto, sint accusamus voluptatum sed voluptatibus illo doloremque atque perferendis quis culpa fugit enim harum eligendi quaerat consectetur itaque?"
+    },
+    {
+      "id": "Hm2IDvkXapA",
+      "title": "sadegh",
+      "description": "shokhan"
+    },
+    {
+      "id": "6a7SQVmZ6sg",
+      "title": "sadegh",
+      "description": "sgdfgsgfdsg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
